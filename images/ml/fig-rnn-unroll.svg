@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="322" viewBox="0 0 720 322" role="img"><title>读入甲赢了乙时，隐藏状态从左向右传递</title><rect width="720" height="322" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<rect x="131.0" y="31" width="144" height="48" rx="9" fill="#e1edff"/>
+<text x="203" y="63" fill="#2454a1" font-size="24" font-weight="650">甲</text>
+<text x="169" y="129" fill="#2454a1" font-size="21" font-weight="400">Wₓ</text>
+<path d="M203 84 L203 154" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(203 154) rotate(90.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<rect x="135.5" y="159" width="135" height="48" rx="9" fill="#dbf4eb"/>
+<text x="203" y="191" fill="#08695f" font-size="24" font-weight="650">h₁</text>
+<path d="M273 183 L335 183" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(335 183) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="304" y="163" fill="#08695f" font-size="21" font-weight="400">Wₕ</text>
+<rect x="333.0" y="31" width="144" height="48" rx="9" fill="#e1edff"/>
+<text x="405" y="63" fill="#2454a1" font-size="24" font-weight="650">赢了</text>
+<text x="371" y="129" fill="#2454a1" font-size="21" font-weight="400">Wₓ</text>
+<path d="M405 84 L405 154" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(405 154) rotate(90.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<rect x="337.5" y="159" width="135" height="48" rx="9" fill="#dbf4eb"/>
+<text x="405" y="191" fill="#08695f" font-size="24" font-weight="650">h₂</text>
+<path d="M475 183 L537 183" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(537 183) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="506" y="163" fill="#08695f" font-size="21" font-weight="400">Wₕ</text>
+<rect x="535.0" y="31" width="144" height="48" rx="9" fill="#e1edff"/>
+<text x="607" y="63" fill="#2454a1" font-size="24" font-weight="650">乙</text>
+<text x="573" y="129" fill="#2454a1" font-size="21" font-weight="400">Wₓ</text>
+<path d="M607 84 L607 154" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(607 154) rotate(90.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<rect x="539.5" y="159" width="135" height="48" rx="9" fill="#dbf4eb"/>
+<text x="607" y="191" fill="#08695f" font-size="24" font-weight="650">h₃</text>
+<text x="54" y="191" fill="#183451" font-size="24" font-weight="400">h₀</text>
+<path d="M80 183 L132 183" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(132 183) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="100" y="163" fill="#08695f" font-size="21" font-weight="400">Wₕ</text>
+<text x="360" y="259" fill="#183451" font-size="24" font-weight="650">每一步都使用同一组 Wₓ、Wₕ 和偏置 b。</text>
+<text x="360" y="297" fill="#183451" font-size="22" font-weight="400">顺序改变，传给下一步的隐藏状态也会改变。</text>
+</g></svg>

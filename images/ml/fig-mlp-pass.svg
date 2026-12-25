@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img"><title>两层 MLP 前向输出与反传误差，第二个隐藏神经元梯度为零</title><rect width="720" height="396" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="96" y="51" fill="#183451" font-size="23" font-weight="650">输入 x</text>
+<rect x="27.5" y="76" width="137" height="48" rx="9" fill="#e1edff"/>
+<text x="96" y="108" fill="#2454a1" font-size="24" font-weight="650">(1, 2)</text>
+<rect x="27.5" y="245" width="137" height="48" rx="9" fill="#dbf4eb"/>
+<text x="96" y="277" fill="#08695f" font-size="24" font-weight="650">(q, 0)</text>
+<path d="M167 100 L201 100" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(201 100) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<path d="M201 269 L167 269" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(167 269) rotate(180.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="184" y="160" fill="#2454a1" font-size="23" font-weight="650">W₁</text>
+<text x="184" y="217" fill="#08695f" font-size="23" font-weight="650">W₁ᵀ</text>
+<text x="272" y="51" fill="#183451" font-size="23" font-weight="650">线性 z₁</text>
+<rect x="203.5" y="76" width="137" height="48" rx="9" fill="#e1edff"/>
+<text x="272" y="108" fill="#2454a1" font-size="24" font-weight="650">(1, −1)</text>
+<rect x="203.5" y="245" width="137" height="48" rx="9" fill="#dbf4eb"/>
+<text x="272" y="277" fill="#08695f" font-size="24" font-weight="650">(q, 0)</text>
+<path d="M343 100 L377 100" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(377 100) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<path d="M377 269 L343 269" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(343 269) rotate(180.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="360" y="160" fill="#2454a1" font-size="23" font-weight="650">ReLU</text>
+<text x="360" y="217" fill="#08695f" font-size="23" font-weight="650">乘 (1, 0)</text>
+<text x="448" y="51" fill="#183451" font-size="23" font-weight="650">激活 a₁</text>
+<rect x="379.5" y="76" width="137" height="48" rx="9" fill="#e1edff"/>
+<text x="448" y="108" fill="#2454a1" font-size="24" font-weight="650">(1, 0)</text>
+<rect x="379.5" y="245" width="137" height="48" rx="9" fill="#dbf4eb"/>
+<text x="448" y="277" fill="#08695f" font-size="24" font-weight="650">(q, q)</text>
+<path d="M519 100 L553 100" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(553 100) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<path d="M553 269 L519 269" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(519 269) rotate(180.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="536" y="160" fill="#2454a1" font-size="23" font-weight="650">W₂</text>
+<text x="536" y="217" fill="#08695f" font-size="23" font-weight="650">W₂ᵀ</text>
+<text x="624" y="51" fill="#183451" font-size="23" font-weight="650">分数 z₂</text>
+<rect x="555.5" y="76" width="137" height="48" rx="9" fill="#e1edff"/>
+<text x="624" y="108" fill="#2454a1" font-size="24" font-weight="650">(1, 0)</text>
+<rect x="555.5" y="245" width="137" height="48" rx="9" fill="#dbf4eb"/>
+<text x="624" y="277" fill="#08695f" font-size="24" font-weight="650">(q, −q)</text>
+<path d="M35 185 L685 185" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<text x="360" y="337" fill="#08695f" font-size="24" font-weight="650">反向传播从右向左，q ≈ 0.731</text>
+<text x="360" y="375" fill="#ab4317" font-size="22" font-weight="400">第二个隐藏单元输入为负，ReLU 截断这一路的梯度。</text>
+</g></svg>

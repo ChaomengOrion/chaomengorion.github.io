@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="398" viewBox="0 0 584 398" role="img" aria-labelledby="title desc">
+<title id="title">K-means 更新质心前后的分界线</title>
+<desc id="desc">空心圆表示初始中心，菱形表示两点的均值。分界线从横坐标 2.5 移至 3，两个簇的成员保持不变。</desc>
+<g font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="584" height="398" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="48" y="28" width="188" height="282" rx="5" fill="#eff6ff" stroke="none" stroke-width="1"/>
+<rect x="236" y="28" width="47" height="282" rx="0" fill="#fff6e4" stroke="none" stroke-width="1"/>
+<rect x="283" y="28" width="235" height="282" rx="5" fill="#ebfaf5" stroke="none" stroke-width="1"/>
+<line x1="95" y1="28" x2="95" y2="310" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="95" y="337" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">1</text>
+<line x1="189" y1="28" x2="189" y2="310" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="189" y="337" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">2</text>
+<line x1="283" y1="28" x2="283" y2="310" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="283" y="337" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">3</text>
+<line x1="377" y1="28" x2="377" y2="310" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="377" y="337" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">4</text>
+<line x1="471" y1="28" x2="471" y2="310" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="471" y="337" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">5</text>
+<line x1="48" y1="263" x2="518" y2="263" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="28" y="270" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">2</text>
+<line x1="48" y1="169" x2="518" y2="169" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="28" y="176" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">3</text>
+<line x1="48" y1="75" x2="518" y2="75" stroke="#c8d8e5" stroke-width="1" stroke-linecap="round"/>
+<text x="28" y="82" text-anchor="middle" font-size="20" font-weight="500" fill="#445e74">4</text>
+<line x1="48" y1="28" x2="48" y2="310" stroke="#445e74" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="48" y1="310" x2="518" y2="310" stroke="#445e74" stroke-width="1.8" stroke-linecap="round"/>
+<text x="27" y="30" text-anchor="middle" font-size="21" font-weight="600" fill="#172f49">x₂</text>
+<text x="543" y="316" text-anchor="middle" font-size="21" font-weight="600" fill="#172f49">x₁</text>
+<line x1="236" y1="28" x2="236" y2="310" stroke="#8b4904" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="283" y1="28" x2="283" y2="310" stroke="#172f49" stroke-width="2.4" stroke-linecap="round"/>
+<text x="229" y="21" text-anchor="end" font-size="19" font-weight="650" fill="#8b4904">原 2.5</text>
+<text x="290" y="21" text-anchor="start" font-size="19" font-weight="650" fill="#172f49">新 3</text>
+<line x1="95" y1="263" x2="142" y2="122" stroke="#1d5da5" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="95" cy="263" r="9" fill="#fff" stroke="#1d5da5" stroke-width="3"/>
+<text x="114" y="270" text-anchor="start" font-size="22" font-weight="600" fill="#1d5da5">c₁</text>
+<line x1="95" y1="169" x2="189" y2="75" stroke="#1d5da5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="95" cy="169" r="9" fill="#1d5da5" stroke="#fff" stroke-width="2"/>
+<text x="81" y="157" text-anchor="end" font-size="21" font-weight="700" fill="#1d5da5">A</text>
+<circle cx="189" cy="75" r="9" fill="#1d5da5" stroke="#fff" stroke-width="2"/>
+<text x="175" y="63" text-anchor="end" font-size="21" font-weight="700" fill="#1d5da5">B</text>
+<polyline points="142,111 153,122 142,133 131,122 142,111" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" fill="#1d5da5" stroke-width="2"/>
+<text x="156" y="139" text-anchor="start" font-size="22" font-weight="600" fill="#1d5da5">c₁′</text>
+<line x1="377" y1="263" x2="424" y2="122" stroke="#087366" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="377" cy="263" r="9" fill="#fff" stroke="#087366" stroke-width="3"/>
+<text x="396" y="270" text-anchor="start" font-size="22" font-weight="600" fill="#087366">c₂</text>
+<line x1="377" y1="169" x2="471" y2="75" stroke="#087366" stroke-width="3" stroke-linecap="round"/>
+<circle cx="377" cy="169" r="9" fill="#087366" stroke="#fff" stroke-width="2"/>
+<text x="363" y="157" text-anchor="end" font-size="21" font-weight="700" fill="#087366">C</text>
+<circle cx="471" cy="75" r="9" fill="#087366" stroke="#fff" stroke-width="2"/>
+<text x="457" y="63" text-anchor="end" font-size="21" font-weight="700" fill="#087366">D</text>
+<polyline points="424,111 435,122 424,133 413,122 424,111" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" fill="#087366" stroke-width="2"/>
+<text x="438" y="139" text-anchor="start" font-size="22" font-weight="600" fill="#087366">c₂′</text>
+<circle cx="59" cy="375" r="8" fill="#fff" stroke="#445e74" stroke-width="3"/>
+<text x="77" y="382" text-anchor="start" font-size="19" font-weight="600" fill="#445e74">初始中心</text>
+<polyline points="225,364 236,375 225,386 214,375 225,364" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" fill="#445e74" stroke-width="1"/>
+<text x="245" y="382" text-anchor="start" font-size="19" font-weight="600" fill="#445e74">更新后的中心</text>
+<circle cx="445" cy="375" r="9" fill="#445e74" stroke="#fff" stroke-width="2"/>
+<text x="464" y="382" text-anchor="start" font-size="19" font-weight="600" fill="#445e74">样本点</text>
+</g>
+</svg>

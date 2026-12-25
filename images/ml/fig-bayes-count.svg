@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img"><title>100 封邮件中有 26 封含词，8 封既含词又是垃圾邮件</title><rect width="720" height="300" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="106" y="43" fill="#183451" font-size="24" font-weight="400">邮件类别</text>
+<text x="276" y="43" fill="#183451" font-size="24" font-weight="400">含词</text>
+<text x="446" y="43" fill="#183451" font-size="24" font-weight="400">不含词</text>
+<text x="616" y="43" fill="#183451" font-size="24" font-weight="400">合计</text>
+<rect x="27.5" y="62" width="157" height="48" rx="9" fill="#e1edff"/>
+<text x="106" y="94" fill="#2454a1" font-size="24" font-weight="650">垃圾邮件</text>
+<rect x="197.5" y="62" width="157" height="48" rx="9" fill="#dbf4eb"/>
+<text x="276" y="94" fill="#08695f" font-size="24" font-weight="650">8</text>
+<rect x="367.5" y="62" width="157" height="48" rx="9" fill="#e1edff"/>
+<text x="446" y="94" fill="#2454a1" font-size="24" font-weight="650">2</text>
+<rect x="537.5" y="62" width="157" height="48" rx="9" fill="#e1edff"/>
+<text x="616" y="94" fill="#2454a1" font-size="24" font-weight="650">10</text>
+<rect x="27.5" y="120" width="157" height="48" rx="9" fill="#edf2f7"/>
+<text x="106" y="152" fill="#183451" font-size="24" font-weight="650">正常邮件</text>
+<rect x="197.5" y="120" width="157" height="48" rx="9" fill="#ffebd6"/>
+<text x="276" y="152" fill="#ab4317" font-size="24" font-weight="650">18</text>
+<rect x="367.5" y="120" width="157" height="48" rx="9" fill="#edf2f7"/>
+<text x="446" y="152" fill="#183451" font-size="24" font-weight="650">72</text>
+<rect x="537.5" y="120" width="157" height="48" rx="9" fill="#edf2f7"/>
+<text x="616" y="152" fill="#183451" font-size="24" font-weight="650">90</text>
+<rect x="27.5" y="178" width="157" height="48" rx="9" fill="#edf2f7"/>
+<text x="106" y="210" fill="#183451" font-size="24" font-weight="650">合计</text>
+<rect x="197.5" y="178" width="157" height="48" rx="9" fill="#ffebd6"/>
+<text x="276" y="210" fill="#ab4317" font-size="24" font-weight="650">26</text>
+<rect x="367.5" y="178" width="157" height="48" rx="9" fill="#edf2f7"/>
+<text x="446" y="210" fill="#183451" font-size="24" font-weight="650">74</text>
+<rect x="537.5" y="178" width="157" height="48" rx="9" fill="#edf2f7"/>
+<text x="616" y="210" fill="#183451" font-size="24" font-weight="650">100</text>
+<text x="188" y="273" fill="#2454a1" font-size="23" font-weight="650">垃圾邮件中含词   8 / 10</text>
+<text x="532" y="273" fill="#ab4317" font-size="22" font-weight="650">含词邮件中是垃圾邮件   8 / 26</text>
+</g></svg>

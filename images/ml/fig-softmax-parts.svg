@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344" role="img"><title>三类分数先取指数再归一化，真实类别是狗时交叉熵用狗的概率</title><rect width="720" height="344" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="78" y="41" fill="#183451" font-size="24" font-weight="650">类别</text>
+<text x="226" y="41" fill="#183451" font-size="24" font-weight="650">分数</text>
+<text x="377" y="41" fill="#183451" font-size="24" font-weight="650">指数</text>
+<text x="558" y="41" fill="#183451" font-size="24" font-weight="650">概率</text>
+<text x="78" y="104" fill="#2454a1" font-size="25" font-weight="650">猫</text>
+<rect x="168.0" y="71" width="114" height="48" rx="9" fill="#e1edff"/>
+<text x="225" y="103" fill="#2454a1" font-size="24" font-weight="650">ln 2</text>
+<path d="M293 95 L333 95" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(333 95) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<text x="378" y="103" fill="#2454a1" font-size="25" font-weight="650">2</text>
+<rect x="446" y="80" width="25" height="30" rx="4" fill="#2454a1"/>
+<rect x="475" y="80" width="25" height="30" rx="4" fill="#2454a1"/>
+<rect x="504" y="80" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="533" y="80" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="562" y="80" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="591" y="80" width="25" height="30" rx="4" fill="#dce5ee"/>
+<text x="654" y="104" fill="#2454a1" font-size="23" font-weight="650">2/6</text>
+<text x="78" y="171" fill="#08695f" font-size="25" font-weight="650">狗</text>
+<rect x="168.0" y="138" width="114" height="48" rx="9" fill="#dbf4eb"/>
+<text x="225" y="170" fill="#08695f" font-size="24" font-weight="650">ln 3</text>
+<path d="M293 162 L333 162" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(333 162) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="378" y="170" fill="#08695f" font-size="25" font-weight="650">3</text>
+<rect x="446" y="147" width="25" height="30" rx="4" fill="#08695f"/>
+<rect x="475" y="147" width="25" height="30" rx="4" fill="#08695f"/>
+<rect x="504" y="147" width="25" height="30" rx="4" fill="#08695f"/>
+<rect x="533" y="147" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="562" y="147" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="591" y="147" width="25" height="30" rx="4" fill="#dce5ee"/>
+<text x="654" y="171" fill="#08695f" font-size="23" font-weight="650">3/6</text>
+<text x="78" y="238" fill="#2454a1" font-size="25" font-weight="650">兔</text>
+<rect x="168.0" y="205" width="114" height="48" rx="9" fill="#e1edff"/>
+<text x="225" y="237" fill="#2454a1" font-size="24" font-weight="650">0</text>
+<path d="M293 229 L333 229" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(333 229) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<text x="378" y="237" fill="#2454a1" font-size="25" font-weight="650">1</text>
+<rect x="446" y="214" width="25" height="30" rx="4" fill="#2454a1"/>
+<rect x="475" y="214" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="504" y="214" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="533" y="214" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="562" y="214" width="25" height="30" rx="4" fill="#dce5ee"/>
+<rect x="591" y="214" width="25" height="30" rx="4" fill="#dce5ee"/>
+<text x="654" y="238" fill="#2454a1" font-size="23" font-weight="650">1/6</text>
+<path d="M30 268 L690 268" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<text x="360" y="313" fill="#08695f" font-size="24" font-weight="650">真实类别为狗，损失 = −ln(3/6) = ln 2</text>
+</g></svg>

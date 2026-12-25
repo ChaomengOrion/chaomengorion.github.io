@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="464" viewBox="0 0 720 464" role="img" aria-labelledby="title">
+<title id="title">两个正样本都在决策边界右边，只有 B 尚未达到单位间隔</title>
+<rect width="720" height="464" fill="#f8fafc" rx="18"/>
+<g font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="22" text-anchor="middle" fill="#173451">
+<rect x="102" y="82" width="236" height="234" fill="#ffedd2"/>
+<rect x="338" y="82" width="334" height="234" fill="#daf3ed"/>
+<path d="M102 82V316H672" stroke="#173451" stroke-width="3" fill="none"/>
+<path d="M338 82V316" stroke="#117364" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M102 202H574V316M220 202V316" stroke="#64748b" stroke-dasharray="5 5" fill="none" stroke-width="2"/>
+<path d="M664 310l10 6-10 6M96 90l6-10 6 10" fill="#173451"/>
+<text x="102" y="34" font-weight="bold">决策边界</text><text x="102" y="64">f = 0</text>
+<g fill="#096357"><text x="338" y="34" font-weight="bold">正类间隔线</text><text x="338" y="64">f = 1</text>
+<text x="547" y="60">w = (1, 0)ᵀ</text><path d="M458 73H630" stroke="#096357" stroke-width="3"/><path d="M639 73l-15-7v14Z"/>
+<circle cx="574" cy="202" r="11"/><text x="574" y="166" font-weight="bold">A (2, 1)</text><text x="540" y="271">间隔已满足</text></g>
+<g fill="#9a4008"><circle cx="220" cy="202" r="11"/><text x="220" y="166" font-weight="bold">B (0.5, 1)</text>
+<path d="M220 239H338" stroke="#9a4008" stroke-width="3"/><path d="M220 239l12-7v14ZM338 239l-12-7v14Z"/><text x="277" y="271">差 0.5</text></g>
+<text x="65" y="111">x₂</text><text x="74" y="210">1</text><text x="102" y="346">0</text><text x="220" y="346">0.5</text><text x="338" y="346">1</text><text x="574" y="346">2</text><text x="669" y="346">x₁</text>
+<g font-weight="bold"><text fill="#9a4008" x="192" y="397">B　m = 0.5</text><text x="192" y="433">损失 = 1 − 0.5 = 0.5</text>
+<text fill="#096357" x="533" y="397">A　m = 2</text><text x="533" y="433">损失 = 0</text></g></g></svg>

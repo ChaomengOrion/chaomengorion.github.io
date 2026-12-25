@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img"><title>2025 Q6，ReLU 对第二个分量的梯度置零</title><rect width="720" height="340" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="115" y="51" fill="#183451" font-size="23" font-weight="650">线性输出 z</text>
+<rect x="223.5" y="19" width="145" height="48" rx="9" fill="#e1edff"/>
+<text x="296" y="51" fill="#2454a1" font-size="24" font-weight="650">1</text>
+<rect x="378.5" y="19" width="145" height="48" rx="9" fill="#ffebd6"/>
+<text x="451" y="51" fill="#ab4317" font-size="24" font-weight="650">−1</text>
+<rect x="533.5" y="19" width="145" height="48" rx="9" fill="#e1edff"/>
+<text x="606" y="51" fill="#2454a1" font-size="24" font-weight="650">2</text>
+<text x="115" y="113" fill="#183451" font-size="23" font-weight="650">ReLU 输出 a</text>
+<rect x="223.5" y="81" width="145" height="48" rx="9" fill="#e1edff"/>
+<text x="296" y="113" fill="#2454a1" font-size="24" font-weight="650">1</text>
+<rect x="378.5" y="81" width="145" height="48" rx="9" fill="#ffebd6"/>
+<text x="451" y="113" fill="#ab4317" font-size="24" font-weight="650">0</text>
+<rect x="533.5" y="81" width="145" height="48" rx="9" fill="#e1edff"/>
+<text x="606" y="113" fill="#2454a1" font-size="24" font-weight="650">2</text>
+<text x="115" y="175" fill="#183451" font-size="23" font-weight="650">概率 y</text>
+<rect x="223.5" y="143" width="145" height="48" rx="9" fill="#e1edff"/>
+<text x="296" y="175" fill="#2454a1" font-size="24" font-weight="650">0.245</text>
+<rect x="378.5" y="143" width="145" height="48" rx="9" fill="#ffebd6"/>
+<text x="451" y="175" fill="#ab4317" font-size="24" font-weight="650">0.090</text>
+<rect x="533.5" y="143" width="145" height="48" rx="9" fill="#e1edff"/>
+<text x="606" y="175" fill="#2454a1" font-size="24" font-weight="650">0.665</text>
+<text x="115" y="237" fill="#183451" font-size="23" font-weight="650">对 a 的梯度</text>
+<rect x="223.5" y="205" width="145" height="48" rx="9" fill="#dbf4eb"/>
+<text x="296" y="237" fill="#08695f" font-size="24" font-weight="650">0.245</text>
+<rect x="378.5" y="205" width="145" height="48" rx="9" fill="#ffebd6"/>
+<text x="451" y="237" fill="#ab4317" font-size="24" font-weight="650">0.090</text>
+<rect x="533.5" y="205" width="145" height="48" rx="9" fill="#dbf4eb"/>
+<text x="606" y="237" fill="#08695f" font-size="24" font-weight="650">−0.335</text>
+<text x="115" y="299" fill="#183451" font-size="23" font-weight="650">对 z 的梯度</text>
+<rect x="223.5" y="267" width="145" height="48" rx="9" fill="#dbf4eb"/>
+<text x="296" y="299" fill="#08695f" font-size="24" font-weight="650">0.245</text>
+<rect x="378.5" y="267" width="145" height="48" rx="9" fill="#ffebd6"/>
+<text x="451" y="299" fill="#ab4317" font-size="24" font-weight="650">0</text>
+<rect x="533.5" y="267" width="145" height="48" rx="9" fill="#dbf4eb"/>
+<text x="606" y="299" fill="#08695f" font-size="24" font-weight="650">−0.335</text>
+<path d="M23 198 L686 198" fill="none" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="291" viewBox="0 0 720 291" role="img"><title>折扣回报中第一步的奖励计入全值，以后的奖励逐步打折</title><rect width="720" height="291" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="110" y="39" fill="#183451" font-size="23" font-weight="650">走过的路</text>
+<text x="286" y="39" fill="#183451" font-size="23" font-weight="650">本步奖励</text>
+<text x="444" y="39" fill="#183451" font-size="23" font-weight="650">折扣</text>
+<text x="609" y="39" fill="#183451" font-size="23" font-weight="650">计入回报</text>
+<rect x="35.5" y="60" width="151" height="48" rx="9" fill="#e1edff"/>
+<text x="111" y="92" fill="#2454a1" font-size="24" font-weight="650">A → A</text>
+<text x="286" y="92" fill="#183451" font-size="26" font-weight="650">1</text>
+<text x="360" y="92" fill="#183451" font-size="24" font-weight="400">×</text>
+<text x="444" y="92" fill="#183451" font-size="24" font-weight="400">1</text>
+<text x="521" y="92" fill="#183451" font-size="24" font-weight="400">=</text>
+<rect x="548.0" y="60" width="124" height="48" rx="9" fill="#dbf4eb"/>
+<text x="610" y="92" fill="#08695f" font-size="24" font-weight="650">1</text>
+<rect x="35.5" y="119" width="151" height="48" rx="9" fill="#e1edff"/>
+<text x="111" y="151" fill="#2454a1" font-size="24" font-weight="650">A → B</text>
+<text x="286" y="151" fill="#183451" font-size="26" font-weight="650">1</text>
+<text x="360" y="151" fill="#183451" font-size="24" font-weight="400">×</text>
+<text x="444" y="151" fill="#183451" font-size="24" font-weight="400">0.5</text>
+<text x="521" y="151" fill="#183451" font-size="24" font-weight="400">=</text>
+<rect x="548.0" y="119" width="124" height="48" rx="9" fill="#dbf4eb"/>
+<text x="610" y="151" fill="#08695f" font-size="24" font-weight="650">0.5</text>
+<rect x="35.5" y="178" width="151" height="48" rx="9" fill="#e1edff"/>
+<text x="111" y="210" fill="#2454a1" font-size="24" font-weight="650">B → B</text>
+<text x="286" y="210" fill="#183451" font-size="26" font-weight="650">2</text>
+<text x="360" y="210" fill="#183451" font-size="24" font-weight="400">×</text>
+<text x="444" y="210" fill="#183451" font-size="24" font-weight="400">0.25</text>
+<text x="521" y="210" fill="#183451" font-size="24" font-weight="400">=</text>
+<rect x="548.0" y="178" width="124" height="48" rx="9" fill="#dbf4eb"/>
+<text x="610" y="210" fill="#08695f" font-size="24" font-weight="650">0.5</text>
+<text x="360" y="268" fill="#08695f" font-size="24" font-weight="650">三步的折扣回报   1 + 0.5 + 0.5 = 2</text>
+</g></svg>

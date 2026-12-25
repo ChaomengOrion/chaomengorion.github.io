@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="360" viewBox="0 0 592 360" role="img" aria-labelledby="title desc">
+<title id="title">因果掩码改变注意力权重</title>
+<desc id="desc">未掩码时两个位置各占一半，输出为 (1,2)。屏蔽未来的第二个位置后，第一个位置的权重变为 1，输出为 (2,0)。</desc>
+<g font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="592" height="360" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="25" y="35" text-anchor="start" font-size="21" font-weight="600" fill="#445e74">值向量</text>
+<text x="216" y="35" text-anchor="middle" font-size="22" font-weight="650" fill="#1d5da5">v₁ = (2, 0)</text>
+<text x="404" y="35" text-anchor="middle" font-size="22" font-weight="650" fill="#087366">v₂ = (0, 4)</text>
+<line x1="16" y1="54" x2="576" y2="54" stroke="#c8d8e5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="18" y="101" text-anchor="start" font-size="21" font-weight="600" fill="#172f49">无遮挡</text>
+<rect x="130" y="72" width="298" height="44" rx="7" fill="#1d5da5" stroke="none" stroke-width="1"/>
+<rect x="279" y="72" width="149" height="44" rx="7" fill="#087366" stroke="none" stroke-width="1"/>
+<rect x="279" y="72" width="12" height="44" rx="0" fill="#087366" stroke="none" stroke-width="1"/>
+<text x="205" y="102" text-anchor="middle" font-size="23" font-weight="650" fill="#fff">0.5</text>
+<text x="353" y="102" text-anchor="middle" font-size="23" font-weight="650" fill="#fff">0.5</text>
+<line x1="440" y1="94" x2="475" y2="94" stroke="#445e74" stroke-width="2.5" stroke-linecap="round"/>
+<polyline points="468,88 475,94 468,100" stroke="#445e74" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="2.5"/>
+<rect x="488" y="72" width="90" height="44" rx="7" fill="#e9f2fc" stroke="none" stroke-width="1"/>
+<text x="533" y="102" text-anchor="middle" font-size="22" font-weight="650" fill="#172f49">(1, 2)</text>
+<text x="20" y="166" text-anchor="start" font-size="20" font-weight="600" fill="#445e74">加权和</text>
+<text x="130" y="166" text-anchor="start" font-size="23" font-weight="600" fill="#172f49">0.5 × (2, 0)  +  0.5 × (0, 4)</text>
+<text x="18" y="247" text-anchor="start" font-size="21" font-weight="600" fill="#172f49">因果掩码</text>
+<rect x="130" y="218" width="298" height="44" rx="7" fill="#1d5da5" stroke="none" stroke-width="1"/>
+<text x="279" y="248" text-anchor="middle" font-size="23" font-weight="650" fill="#fff">1</text>
+<line x1="440" y1="240" x2="475" y2="240" stroke="#445e74" stroke-width="2.5" stroke-linecap="round"/>
+<polyline points="468,234 475,240 468,246" stroke="#445e74" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="2.5"/>
+<rect x="488" y="218" width="90" height="44" rx="7" fill="#e9f2fc" stroke="none" stroke-width="1"/>
+<text x="533" y="248" text-anchor="middle" font-size="22" font-weight="650" fill="#172f49">(2, 0)</text>
+<text x="20" y="312" text-anchor="start" font-size="20" font-weight="600" fill="#445e74">加权和</text>
+<text x="130" y="312" text-anchor="start" font-size="23" font-weight="600" fill="#172f49">1 × (2, 0)  +  0 × (0, 4)</text>
+<line x1="16" y1="198" x2="576" y2="198" stroke="#c8d8e5" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+</svg>

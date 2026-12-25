@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="292" viewBox="0 0 720 292" role="img"><title>灰度跳变在差分滤波和均值滤波下的输出</title><rect width="720" height="292" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="98" y="63" fill="#183451" font-size="23" font-weight="650">输入</text>
+<rect x="199.0" y="31" width="108" height="48" rx="9" fill="#334155"/>
+<text x="253" y="63" fill="white" font-size="24" font-weight="650">20</text>
+<rect x="319.0" y="31" width="108" height="48" rx="9" fill="#334155"/>
+<text x="373" y="63" fill="white" font-size="24" font-weight="650">20</text>
+<rect x="439.0" y="31" width="108" height="48" rx="9" fill="#cbd5e1"/>
+<text x="493" y="63" fill="#183451" font-size="24" font-weight="650">80</text>
+<rect x="559.0" y="31" width="108" height="48" rx="9" fill="#cbd5e1"/>
+<text x="613" y="63" fill="#183451" font-size="24" font-weight="650">80</text>
+<text x="98" y="153" fill="#183451" font-size="23" font-weight="650">相邻作差</text>
+<rect x="259.0" y="121" width="108" height="48" rx="9" fill="#e1edff"/>
+<text x="313" y="153" fill="#2454a1" font-size="24" font-weight="650">0</text>
+<rect x="379.0" y="121" width="108" height="48" rx="9" fill="#ffebd6"/>
+<text x="433" y="153" fill="#ab4317" font-size="24" font-weight="650">60</text>
+<rect x="499.0" y="121" width="108" height="48" rx="9" fill="#e1edff"/>
+<text x="553" y="153" fill="#2454a1" font-size="24" font-weight="650">0</text>
+<text x="98" y="243" fill="#183451" font-size="23" font-weight="650">相邻取平均</text>
+<rect x="259.0" y="211" width="108" height="48" rx="9" fill="#dbf4eb"/>
+<text x="313" y="243" fill="#08695f" font-size="24" font-weight="650">20</text>
+<rect x="379.0" y="211" width="108" height="48" rx="9" fill="#dbf4eb"/>
+<text x="433" y="243" fill="#08695f" font-size="24" font-weight="650">50</text>
+<rect x="499.0" y="211" width="108" height="48" rx="9" fill="#dbf4eb"/>
+<text x="553" y="243" fill="#08695f" font-size="24" font-weight="650">80</text>
+<path d="M373 83 L423 117" fill="none" stroke="#ab4317" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(423 117) rotate(34.2157021324374)" fill="#ab4317" d="M0 0l-12 -6v12Z"/>
+<path d="M493 83 L443 117" fill="none" stroke="#ab4317" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(443 117) rotate(145.7842978675626)" fill="#ab4317" d="M0 0l-12 -6v12Z"/>
+</g></svg>

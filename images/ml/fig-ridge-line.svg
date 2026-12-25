@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img"><title>完全拟合的解都在一条直线上，其中到原点最近的是两权重相等的点</title><rect width="720" height="360" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<path d="M36 287 L367 287" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<path d="M92 25 L92 333" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<path d="M40 15 L354 329" fill="none" stroke="#2454a1" stroke-width="4" stroke-dasharray="none"/>
+<path d="M92 287 L202 177" fill="none" stroke="#08695f" stroke-width="4" stroke-dasharray="7 5"/>
+<circle cx="92" cy="67" r="8" fill="#2454a1"/>
+<circle cx="312" cy="287" r="8" fill="#2454a1"/>
+<circle cx="202" cy="177" r="8" fill="#08695f"/>
+<text x="150" y="58" fill="#2454a1" font-size="24" font-weight="400">(0, 1)</text>
+<text x="270" y="322" fill="#2454a1" font-size="24" font-weight="400">(1, 0)</text>
+<text x="281" y="159" fill="#08695f" font-size="23" font-weight="650">(0.5, 0.5)</text>
+<text x="62" y="314" fill="#183451" font-size="24" font-weight="400">0</text>
+<text x="37" y="93" fill="#183451" font-size="24" font-weight="400">w₂</text>
+<text x="383" y="294" fill="#183451" font-size="24" font-weight="400">w₁</text>
+<text x="537" y="74" fill="#2454a1" font-size="27" font-weight="650">w₁ + w₂ = 1</text>
+<text x="537" y="119" fill="#183451" font-size="22" font-weight="400">蓝线上训练误差都为 0</text>
+<text x="536" y="193" fill="#08695f" font-size="28" font-weight="650">w₁² + w₂²</text>
+<text x="536" y="232" fill="#183451" font-size="22" font-weight="400">等于到原点的距离平方</text>
+<text x="536" y="276" fill="#08695f" font-size="22" font-weight="650">绿点的值最小，为 0.5</text>
+</g></svg>

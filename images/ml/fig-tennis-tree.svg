@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="492" viewBox="0 0 720 492" role="img"><title>14 天先按天气分组，晴天再看湿度，雨天再看风力，阴天直接打球</title><rect width="720" height="492" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<rect x="186.0" y="18" width="348" height="48" rx="9" fill="#e1edff"/>
+<text x="360" y="50" fill="#2454a1" font-size="24" font-weight="650">14 天    打 9 天 · 不打 5 天</text>
+<text x="360" y="100" fill="#2454a1" font-size="24" font-weight="650">天气</text>
+<path d="M360 111 L144 145" fill="none" stroke="#2454a1" stroke-width="2" stroke-dasharray="none"/>
+<rect x="41" y="145" width="206" height="91" rx="9" fill="#e1edff"/>
+<text x="144" y="180" fill="#2454a1" font-size="26" font-weight="650">晴天</text>
+<text x="144" y="215" fill="#183451" font-size="21" font-weight="400">打 2 天 · 不打 3 天</text>
+<path d="M360 111 L360 145" fill="none" stroke="#2454a1" stroke-width="2" stroke-dasharray="none"/>
+<rect x="257" y="145" width="206" height="91" rx="9" fill="#e1edff"/>
+<text x="360" y="180" fill="#2454a1" font-size="26" font-weight="650">阴天</text>
+<text x="360" y="215" fill="#183451" font-size="21" font-weight="400">打 4 天 · 不打 0 天</text>
+<path d="M360 111 L576 145" fill="none" stroke="#2454a1" stroke-width="2" stroke-dasharray="none"/>
+<rect x="473" y="145" width="206" height="91" rx="9" fill="#e1edff"/>
+<text x="576" y="180" fill="#2454a1" font-size="26" font-weight="650">雨天</text>
+<text x="576" y="215" fill="#183451" font-size="21" font-weight="400">打 3 天 · 不打 2 天</text>
+<path d="M144 236 L144 258" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<text x="144" y="286" fill="#183451" font-size="24" font-weight="650">湿度</text>
+<path d="M144 300 L72 344" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<path d="M144 300 L216 344" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<path d="M576 236 L576 258" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<text x="576" y="286" fill="#183451" font-size="24" font-weight="650">风力</text>
+<path d="M576 300 L504 344" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<path d="M576 300 L648 344" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<path d="M360 236 L360 344" fill="none" stroke="#08695f" stroke-width="2" stroke-dasharray="none"/>
+<rect x="4" y="344" width="136" height="112" rx="9" fill="#ffebd6"/>
+<text x="72" y="375" fill="#183451" font-size="22" font-weight="400">高</text>
+<text x="72" y="409" fill="#ab4317" font-size="25" font-weight="650">不打球</text>
+<text x="72" y="440" fill="#183451" font-size="21" font-weight="400">1, 2, 8</text>
+<rect x="148" y="344" width="136" height="112" rx="9" fill="#dbf4eb"/>
+<text x="216" y="375" fill="#183451" font-size="22" font-weight="400">正常</text>
+<text x="216" y="409" fill="#08695f" font-size="25" font-weight="650">打球</text>
+<text x="216" y="440" fill="#183451" font-size="21" font-weight="400">9, 11</text>
+<rect x="292" y="344" width="136" height="112" rx="9" fill="#dbf4eb"/>
+<text x="360" y="375" fill="#183451" font-size="22" font-weight="400">全部</text>
+<text x="360" y="409" fill="#08695f" font-size="25" font-weight="650">打球</text>
+<text x="360" y="440" fill="#183451" font-size="21" font-weight="400">3, 7, 12, 13</text>
+<rect x="436" y="344" width="136" height="112" rx="9" fill="#dbf4eb"/>
+<text x="504" y="375" fill="#183451" font-size="22" font-weight="400">弱</text>
+<text x="504" y="409" fill="#08695f" font-size="25" font-weight="650">打球</text>
+<text x="504" y="440" fill="#183451" font-size="21" font-weight="400">4, 5, 10</text>
+<rect x="580" y="344" width="136" height="112" rx="9" fill="#ffebd6"/>
+<text x="648" y="375" fill="#183451" font-size="22" font-weight="400">强</text>
+<text x="648" y="409" fill="#ab4317" font-size="25" font-weight="650">不打球</text>
+<text x="648" y="440" fill="#183451" font-size="21" font-weight="400">6, 14</text>
+</g></svg>

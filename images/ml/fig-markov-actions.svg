@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img"><title>MP 增加奖励得到 MRP，再允许选择动作得到 MDP</title><rect width="720" height="300" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<rect x="22" y="31" width="210" height="172" rx="9" fill="#e1edff"/>
+<text x="127" y="78" fill="#2454a1" font-size="31" font-weight="650">MP</text>
+<text x="127" y="126" fill="#2454a1" font-size="24" font-weight="650">状态转移</text>
+<text x="127" y="170" fill="#183451" font-size="20" font-weight="400">A 有一半概率到 B</text>
+<path d="M233 111 L253 111" fill="none" stroke="#183451" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(253 111) rotate(0.0)" fill="#183451" d="M0 0l-12 -6v12Z"/>
+<rect x="255" y="31" width="210" height="172" rx="9" fill="#dbf4eb"/>
+<text x="360" y="78" fill="#08695f" font-size="31" font-weight="650">MRP</text>
+<text x="360" y="126" fill="#08695f" font-size="24" font-weight="650">增加奖励</text>
+<text x="360" y="170" fill="#183451" font-size="20" font-weight="400">记录这一步的得分</text>
+<path d="M466 111 L486 111" fill="none" stroke="#183451" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(486 111) rotate(0.0)" fill="#183451" d="M0 0l-12 -6v12Z"/>
+<rect x="488" y="31" width="210" height="172" rx="9" fill="#ffebd6"/>
+<text x="593" y="78" fill="#ab4317" font-size="31" font-weight="650">MDP</text>
+<text x="593" y="126" fill="#ab4317" font-size="24" font-weight="650">增加动作</text>
+<text x="593" y="170" fill="#183451" font-size="20" font-weight="400">先选动作，再转移</text>
+<text x="360" y="258" fill="#183451" font-size="24" font-weight="650">给定策略后，MDP 就能按该策略化为 MRP。</text>
+</g></svg>

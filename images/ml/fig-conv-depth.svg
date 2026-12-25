@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="338" viewBox="0 0 720 338" role="img"><title>一个滤波器覆盖三个输入通道，求和后只加一次偏置</title><rect width="720" height="338" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<rect x="25.0" y="37" width="162" height="48" rx="9" fill="#ffebd6"/>
+<text x="106" y="69" fill="#ab4317" font-size="24" font-weight="650">红色通道</text>
+<path d="M191 61 L247 61" fill="none" stroke="#ab4317" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(247 61) rotate(0.0)" fill="#ab4317" d="M0 0l-12 -6v12Z"/>
+<rect x="255.0" y="37" width="94" height="48" rx="9" fill="#ffebd6"/>
+<text x="302" y="69" fill="#ab4317" font-size="26" font-weight="650">9</text>
+<path d="M354 61 L422 135" fill="none" stroke="#ab4317" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(422 135) rotate(47.41950921665634)" fill="#ab4317" d="M0 0l-12 -6v12Z"/>
+<rect x="25.0" y="127" width="162" height="48" rx="9" fill="#dbf4eb"/>
+<text x="106" y="159" fill="#08695f" font-size="24" font-weight="650">绿色通道</text>
+<path d="M191 151 L247 151" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(247 151) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<rect x="255.0" y="127" width="94" height="48" rx="9" fill="#dbf4eb"/>
+<text x="302" y="159" fill="#08695f" font-size="26" font-weight="650">−4</text>
+<path d="M354 151 L422 151" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(422 151) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<rect x="25.0" y="217" width="162" height="48" rx="9" fill="#e1edff"/>
+<text x="106" y="249" fill="#2454a1" font-size="24" font-weight="650">蓝色通道</text>
+<path d="M191 241 L247 241" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(247 241) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<rect x="255.0" y="217" width="94" height="48" rx="9" fill="#e1edff"/>
+<text x="302" y="249" fill="#2454a1" font-size="26" font-weight="650">2</text>
+<path d="M354 241 L422 167" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(422 167) rotate(-47.41950921665634)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<text x="302" y="22" fill="#183451" font-size="19" font-weight="400">乘加结果</text>
+<rect x="425.0" y="127" width="104" height="48" rx="9" fill="#e1edff"/>
+<text x="477" y="159" fill="#2454a1" font-size="23" font-weight="650">和 7</text>
+<path d="M536 151 L593 151" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(593 151) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<text x="559" y="102" fill="#183451" font-size="22" font-weight="650">加偏置 1</text>
+<rect x="599.0" y="127" width="96" height="48" rx="9" fill="#dbf4eb"/>
+<text x="647" y="159" fill="#08695f" font-size="27" font-weight="650">8</text>
+<text x="360" y="312" fill="#183451" font-size="22" font-weight="650">每个位置输出一个数。再用一个卷积核，就多一个输出通道。</text>
+</g></svg>

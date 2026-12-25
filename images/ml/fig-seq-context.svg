@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" role="img"><title>翻译时，编码器保留每个词的状态，解码器生成当前词时按需读取</title><rect width="720" height="370" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<rect x="64.0" y="23" width="152" height="48" rx="9" fill="#e1edff"/>
+<text x="140" y="55" fill="#2454a1" font-size="24" font-weight="650">甲</text>
+<path d="M140 75 L140 104" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(140 104) rotate(90.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<rect x="60.0" y="109" width="160" height="48" rx="9" fill="#dbf4eb"/>
+<text x="140" y="141" fill="#08695f" font-size="24" font-weight="650">状态 1</text>
+<path d="M224 133 L276 133" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(276 133) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<path d="M140 160 L360 239" fill="none" stroke="#08695f" stroke-width="2" stroke-dasharray="none"/>
+<rect x="284.0" y="23" width="152" height="48" rx="9" fill="#e1edff"/>
+<text x="360" y="55" fill="#2454a1" font-size="24" font-weight="650">赢了</text>
+<path d="M360 75 L360 104" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(360 104) rotate(90.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<rect x="280.0" y="109" width="160" height="48" rx="9" fill="#dbf4eb"/>
+<text x="360" y="141" fill="#08695f" font-size="24" font-weight="650">状态 2</text>
+<path d="M444 133 L496 133" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(496 133) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<path d="M360 160 L360 239" fill="none" stroke="#08695f" stroke-width="5" stroke-dasharray="none"/>
+<rect x="504.0" y="23" width="152" height="48" rx="9" fill="#e1edff"/>
+<text x="580" y="55" fill="#2454a1" font-size="24" font-weight="650">乙</text>
+<path d="M580 75 L580 104" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(580 104) rotate(90.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<rect x="500.0" y="109" width="160" height="48" rx="9" fill="#dbf4eb"/>
+<text x="580" y="141" fill="#08695f" font-size="24" font-weight="650">状态 3</text>
+<path d="M580 160 L360 239" fill="none" stroke="#08695f" stroke-width="2" stroke-dasharray="none"/>
+<rect x="211.0" y="240" width="298" height="48" rx="9" fill="#dbf4eb"/>
+<text x="360" y="272" fill="#08695f" font-size="24" font-weight="650">加权汇总三个状态</text>
+<text x="360" y="337" fill="#183451" font-size="24" font-weight="650">翻译“赢了”时，中间位置的权重可以更大。</text>
+</g></svg>

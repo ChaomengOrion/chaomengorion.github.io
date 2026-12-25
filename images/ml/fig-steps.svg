@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="456" viewBox="0 0 608 456" role="img" aria-labelledby="title desc">
+<title id="title">学习率与参数的变化轨迹</title>
+<desc id="desc">每幅图均从 w 等于 2 出发，横向为连续三次更新。虚线为零，右下图纵轴单独缩放。</desc>
+<g font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="608" height="456" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="4" y="4" width="296" height="220" rx="14" fill="#f5f8fb" stroke="none" stroke-width="1"/>
+<text x="20" y="35" text-anchor="start" font-size="22" font-weight="700" fill="#087366">η = 0.5</text>
+<text x="284" y="35" text-anchor="end" font-size="21" font-weight="600" fill="#172f49">逐步收敛</text>
+<line x1="22" y1="134" x2="280" y2="134" stroke="#8ea5b9" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5"/>
+<polyline points="36,86 112,110 188,122 264,128" stroke="#087366" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="3.5"/>
+<circle cx="36" cy="86" r="6" fill="#087366" stroke="#fff" stroke-width="2"/>
+<text x="36" y="73" text-anchor="middle" font-size="20" font-weight="650" fill="#087366">2</text>
+<circle cx="112" cy="110" r="6" fill="#087366" stroke="#fff" stroke-width="2"/>
+<text x="112" y="97" text-anchor="middle" font-size="20" font-weight="650" fill="#087366">1</text>
+<circle cx="188" cy="122" r="6" fill="#087366" stroke="#fff" stroke-width="2"/>
+<text x="188" y="109" text-anchor="middle" font-size="20" font-weight="650" fill="#087366">0.5</text>
+<circle cx="264" cy="128" r="6" fill="#087366" stroke="#fff" stroke-width="2"/>
+<text x="264" y="115" text-anchor="middle" font-size="20" font-weight="650" fill="#087366">0.25</text>
+<rect x="308" y="4" width="296" height="220" rx="14" fill="#f5f8fb" stroke="none" stroke-width="1"/>
+<text x="324" y="35" text-anchor="start" font-size="22" font-weight="700" fill="#1d5da5">η = 1</text>
+<text x="588" y="35" text-anchor="end" font-size="21" font-weight="600" fill="#172f49">一步到达</text>
+<line x1="326" y1="134" x2="584" y2="134" stroke="#8ea5b9" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5"/>
+<polyline points="340,86 416,134 492,134 568,134" stroke="#1d5da5" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="3.5"/>
+<circle cx="340" cy="86" r="6" fill="#1d5da5" stroke="#fff" stroke-width="2"/>
+<text x="340" y="73" text-anchor="middle" font-size="20" font-weight="650" fill="#1d5da5">2</text>
+<circle cx="416" cy="134" r="6" fill="#1d5da5" stroke="#fff" stroke-width="2"/>
+<text x="416" y="121" text-anchor="middle" font-size="20" font-weight="650" fill="#1d5da5">0</text>
+<circle cx="492" cy="134" r="6" fill="#1d5da5" stroke="#fff" stroke-width="2"/>
+<text x="492" y="121" text-anchor="middle" font-size="20" font-weight="650" fill="#1d5da5">0</text>
+<circle cx="568" cy="134" r="6" fill="#1d5da5" stroke="#fff" stroke-width="2"/>
+<text x="568" y="121" text-anchor="middle" font-size="20" font-weight="650" fill="#1d5da5">0</text>
+<rect x="4" y="232" width="296" height="220" rx="14" fill="#f5f8fb" stroke="none" stroke-width="1"/>
+<text x="20" y="263" text-anchor="start" font-size="22" font-weight="700" fill="#8b4904">η = 2</text>
+<text x="284" y="263" text-anchor="end" font-size="21" font-weight="600" fill="#172f49">等幅振荡</text>
+<line x1="22" y1="362" x2="280" y2="362" stroke="#8ea5b9" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5"/>
+<polyline points="36,314 112,410 188,314 264,410" stroke="#8b4904" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="3.5"/>
+<circle cx="36" cy="314" r="6" fill="#8b4904" stroke="#fff" stroke-width="2"/>
+<text x="36" y="301" text-anchor="middle" font-size="20" font-weight="650" fill="#8b4904">2</text>
+<circle cx="112" cy="410" r="6" fill="#8b4904" stroke="#fff" stroke-width="2"/>
+<text x="112" y="439" text-anchor="middle" font-size="20" font-weight="650" fill="#8b4904">−2</text>
+<circle cx="188" cy="314" r="6" fill="#8b4904" stroke="#fff" stroke-width="2"/>
+<text x="188" y="301" text-anchor="middle" font-size="20" font-weight="650" fill="#8b4904">2</text>
+<circle cx="264" cy="410" r="6" fill="#8b4904" stroke="#fff" stroke-width="2"/>
+<text x="264" y="439" text-anchor="middle" font-size="20" font-weight="650" fill="#8b4904">−2</text>
+<rect x="308" y="232" width="296" height="220" rx="14" fill="#f5f8fb" stroke="none" stroke-width="1"/>
+<text x="324" y="263" text-anchor="start" font-size="22" font-weight="700" fill="#ac411c">η = 3</text>
+<text x="588" y="263" text-anchor="end" font-size="21" font-weight="600" fill="#172f49">振荡发散</text>
+<line x1="326" y1="362" x2="584" y2="362" stroke="#8ea5b9" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5"/>
+<polyline points="340,356 416,374 492,338 568,410" stroke="#ac411c" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="3.5"/>
+<circle cx="340" cy="356" r="6" fill="#ac411c" stroke="#fff" stroke-width="2"/>
+<text x="340" y="343" text-anchor="middle" font-size="20" font-weight="650" fill="#ac411c">2</text>
+<circle cx="416" cy="374" r="6" fill="#ac411c" stroke="#fff" stroke-width="2"/>
+<text x="416" y="403" text-anchor="middle" font-size="20" font-weight="650" fill="#ac411c">−4</text>
+<circle cx="492" cy="338" r="6" fill="#ac411c" stroke="#fff" stroke-width="2"/>
+<text x="492" y="325" text-anchor="middle" font-size="20" font-weight="650" fill="#ac411c">8</text>
+<circle cx="568" cy="410" r="6" fill="#ac411c" stroke="#fff" stroke-width="2"/>
+<text x="568" y="439" text-anchor="middle" font-size="20" font-weight="650" fill="#ac411c">−16</text>
+</g>
+</svg>

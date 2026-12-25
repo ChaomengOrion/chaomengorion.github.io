@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="397" viewBox="0 0 720 397" role="img"><title>回归网络反向传播，两条路径中第二条被 ReLU 的零导数截断</title><rect width="720" height="397" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="100" y="45" fill="#183451" font-size="24" font-weight="650">第一层分数</text>
+<text x="359" y="45" fill="#183451" font-size="24" font-weight="650">ReLU 输出</text>
+<text x="608" y="45" fill="#183451" font-size="24" font-weight="650">预测值</text>
+<rect x="29.0" y="90" width="142" height="48" rx="9" fill="#dbf4eb"/>
+<text x="100" y="122" fill="#08695f" font-size="25" font-weight="650">z₁ = 3</text>
+<rect x="288.0" y="90" width="142" height="48" rx="9" fill="#dbf4eb"/>
+<text x="359" y="122" fill="#08695f" font-size="25" font-weight="650">h₁ = 3</text>
+<path d="M290 149 L167 149" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(167 149) rotate(180.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="228" y="132" fill="#08695f" font-size="24" font-weight="650">× 1</text>
+<text x="100" y="160" fill="#08695f" font-size="24" font-weight="650">梯度 4</text>
+<text x="359" y="160" fill="#08695f" font-size="24" font-weight="650">梯度 4</text>
+<path d="M542 180 L433 149" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(433 149) rotate(-164.12405349477743)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="505" y="122" fill="#08695f" font-size="22" font-weight="650">× 2</text>
+<rect x="29.0" y="218" width="142" height="48" rx="9" fill="#ffebd6"/>
+<text x="100" y="250" fill="#ab4317" font-size="25" font-weight="650">z₂ = −1</text>
+<rect x="288.0" y="218" width="142" height="48" rx="9" fill="#ffebd6"/>
+<text x="359" y="250" fill="#ab4317" font-size="25" font-weight="650">h₂ = 0</text>
+<path d="M290 277 L167 277" fill="none" stroke="#ab4317" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(167 277) rotate(180.0)" fill="#ab4317" d="M0 0l-12 -6v12Z"/>
+<text x="228" y="260" fill="#ab4317" font-size="24" font-weight="650">× 0</text>
+<text x="100" y="288" fill="#ab4317" font-size="24" font-weight="650">梯度 0</text>
+<text x="359" y="288" fill="#ab4317" font-size="24" font-weight="650">梯度 −2</text>
+<path d="M542 196 L433 277" fill="none" stroke="#ab4317" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(433 277) rotate(143.38324848092935)" fill="#ab4317" d="M0 0l-12 -6v12Z"/>
+<text x="505" y="274" fill="#ab4317" font-size="22" font-weight="650">× (−1)</text>
+<rect x="537.0" y="120" width="146" height="48" rx="9" fill="#e1edff"/>
+<text x="610" y="152" fill="#2454a1" font-size="25" font-weight="650">预测 7</text>
+<text x="612" y="195" fill="#2454a1" font-size="24" font-weight="650">梯度 2</text>
+<path d="M26 315 L694 315" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<text x="360" y="362" fill="#183451" font-size="23" font-weight="650">从右往左，先乘输出层权重，再乘 ReLU 的斜率。</text>
+</g></svg>

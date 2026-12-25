@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="322" viewBox="0 0 720 322" role="img"><title>负间隔表示错分，间隔从零到一仍产生合页损失</title><rect width="720" height="322" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<rect x="60" y="55" width="200" height="185" rx="0" fill="#ffebd6"/>
+<text x="160" y="37" fill="#ab4317" font-size="23" font-weight="650">错分</text>
+<rect x="260" y="55" width="200" height="185" rx="0" fill="#e1edff"/>
+<text x="360" y="37" fill="#2454a1" font-size="23" font-weight="650">分对但太近</text>
+<rect x="460" y="55" width="200" height="185" rx="0" fill="#dbf4eb"/>
+<text x="560" y="37" fill="#08695f" font-size="23" font-weight="650">满足间隔</text>
+<path d="M260 55 L260 245" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<path d="M460 55 L460 245" fill="none" stroke="#08695f" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M60 240 L672 240" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="none"/>
+<path d="M60 70 L460 240" fill="none" stroke="#ab4317" stroke-width="5" stroke-dasharray="none"/>
+<path d="M460 240 L660 240" fill="none" stroke="#08695f" stroke-width="6" stroke-dasharray="none"/>
+<text x="60" y="270" fill="#183451" font-size="24" font-weight="400">-1</text>
+<text x="260" y="270" fill="#183451" font-size="24" font-weight="400">0</text>
+<text x="460" y="270" fill="#183451" font-size="24" font-weight="400">1</text>
+<text x="660" y="270" fill="#183451" font-size="24" font-weight="400">2</text>
+<text x="33" y="163" fill="#183451" font-size="24" font-weight="400">1</text>
+<text x="33" y="78" fill="#183451" font-size="24" font-weight="400">2</text>
+<circle cx="360" cy="197.5" r="8" fill="#2454a1"/>
+<text x="372" y="139" fill="#2454a1" font-size="21" font-weight="650">B 损失 0.5</text>
+<path d="M360 152 L360 187" fill="none" stroke="#2454a1" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="660" cy="240" r="8" fill="#08695f"/>
+<text x="586" y="206" fill="#08695f" font-size="21" font-weight="650">A 损失 0</text>
+<text x="360" y="306" fill="#183451" font-size="23" font-weight="400">函数间隔 m = y f(x)</text>
+</g></svg>

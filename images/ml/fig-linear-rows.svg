@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="388" viewBox="0 0 720 388" role="img"><title>同一组输入给两个神经元，每个神经元用自己的一行权重和一个偏置</title><rect width="720" height="388" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="360" y="43" fill="#183451" font-size="28" font-weight="650">同一个输入    x₁ = 2，x₂ = −1</text>
+<text x="88" y="99" fill="#183451" font-size="23" font-weight="650">权重行</text>
+<text x="287" y="99" fill="#183451" font-size="23" font-weight="650">与输入相乘</text>
+<text x="492" y="99" fill="#183451" font-size="23" font-weight="650">偏置</text>
+<text x="622" y="99" fill="#183451" font-size="23" font-weight="650">线性输出</text>
+<rect x="18" y="118" width="684" height="68" rx="13" fill="#e1edff"/>
+<text x="88" y="160" fill="#2454a1" font-size="27" font-weight="650">(1, −1)</text>
+<text x="290" y="160" fill="#2454a1" font-size="23" font-weight="650">1 × 2 + (−1) × (−1)</text>
+<text x="439" y="160" fill="#2454a1" font-size="26" font-weight="400">+</text>
+<text x="492" y="160" fill="#2454a1" font-size="27" font-weight="650">0</text>
+<path d="M538 151 L572 151" fill="none" stroke="#2454a1" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(572 151) rotate(0.0)" fill="#2454a1" d="M0 0l-12 -6v12Z"/>
+<text x="622" y="161" fill="#2454a1" font-size="32" font-weight="650">3</text>
+<rect x="18" y="213" width="684" height="68" rx="13" fill="#dbf4eb"/>
+<text x="88" y="255" fill="#08695f" font-size="27" font-weight="650">(1, 2)</text>
+<text x="290" y="255" fill="#08695f" font-size="23" font-weight="650">1 × 2 + 2 × (−1)</text>
+<text x="439" y="255" fill="#08695f" font-size="26" font-weight="400">+</text>
+<text x="492" y="255" fill="#08695f" font-size="27" font-weight="650">−1</text>
+<path d="M538 246 L572 246" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(572 246) rotate(0.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<text x="622" y="256" fill="#08695f" font-size="32" font-weight="650">−1</text>
+<path d="M152 113 L152 280" fill="none" stroke="white" stroke-width="4" stroke-dasharray="none"/>
+<text x="360" y="328" fill="#183451" font-size="25" font-weight="650">2 个神经元 ×（2 个权重 + 1 个偏置）</text>
+<text x="360" y="364" fill="#183451" font-size="24" font-weight="400">共 6 个可训练参数</text>
+</g></svg>

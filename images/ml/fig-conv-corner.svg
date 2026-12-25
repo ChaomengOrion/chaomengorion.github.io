@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="374" viewBox="0 0 720 374" role="img"><title>卷积窗口覆盖补零后的左上角，右列相加得到 9，左列全为零</title><rect width="720" height="374" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="123" y="44" fill="#183451" font-size="24" font-weight="650">左上角窗口</text>
+<text x="360" y="44" fill="#183451" font-size="24" font-weight="650">卷积核</text>
+<text x="597" y="44" fill="#183451" font-size="24" font-weight="650">对应位置相乘</text>
+<rect x="36.0" y="78" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="63" y="110" fill="#ab4317" font-size="25" font-weight="650">0</text>
+<rect x="96.0" y="78" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="123" y="110" fill="#2454a1" font-size="25" font-weight="650">0</text>
+<rect x="156.0" y="78" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="183" y="110" fill="#08695f" font-size="25" font-weight="650">0</text>
+<rect x="36.0" y="138" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="63" y="170" fill="#ab4317" font-size="25" font-weight="650">0</text>
+<rect x="96.0" y="138" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="123" y="170" fill="#2454a1" font-size="25" font-weight="650">1</text>
+<rect x="156.0" y="138" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="183" y="170" fill="#08695f" font-size="25" font-weight="650">2</text>
+<rect x="36.0" y="198" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="63" y="230" fill="#ab4317" font-size="25" font-weight="650">0</text>
+<rect x="96.0" y="198" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="123" y="230" fill="#2454a1" font-size="25" font-weight="650">6</text>
+<rect x="156.0" y="198" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="183" y="230" fill="#08695f" font-size="25" font-weight="650">7</text>
+<rect x="273.0" y="78" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="300" y="110" fill="#ab4317" font-size="25" font-weight="650">-1</text>
+<rect x="333.0" y="78" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="360" y="110" fill="#2454a1" font-size="25" font-weight="650">0</text>
+<rect x="393.0" y="78" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="420" y="110" fill="#08695f" font-size="25" font-weight="650">1</text>
+<rect x="273.0" y="138" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="300" y="170" fill="#ab4317" font-size="25" font-weight="650">-1</text>
+<rect x="333.0" y="138" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="360" y="170" fill="#2454a1" font-size="25" font-weight="650">0</text>
+<rect x="393.0" y="138" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="420" y="170" fill="#08695f" font-size="25" font-weight="650">1</text>
+<rect x="273.0" y="198" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="300" y="230" fill="#ab4317" font-size="25" font-weight="650">-1</text>
+<rect x="333.0" y="198" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="360" y="230" fill="#2454a1" font-size="25" font-weight="650">0</text>
+<rect x="393.0" y="198" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="420" y="230" fill="#08695f" font-size="25" font-weight="650">1</text>
+<rect x="510.0" y="78" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="537" y="110" fill="#ab4317" font-size="25" font-weight="650">0</text>
+<rect x="570.0" y="78" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="597" y="110" fill="#2454a1" font-size="25" font-weight="650">0</text>
+<rect x="630.0" y="78" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="657" y="110" fill="#08695f" font-size="25" font-weight="650">0</text>
+<rect x="510.0" y="138" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="537" y="170" fill="#ab4317" font-size="25" font-weight="650">0</text>
+<rect x="570.0" y="138" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="597" y="170" fill="#2454a1" font-size="25" font-weight="650">0</text>
+<rect x="630.0" y="138" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="657" y="170" fill="#08695f" font-size="25" font-weight="650">2</text>
+<rect x="510.0" y="198" width="54" height="48" rx="9" fill="#ffebd6"/>
+<text x="537" y="230" fill="#ab4317" font-size="25" font-weight="650">0</text>
+<rect x="570.0" y="198" width="54" height="48" rx="9" fill="#e1edff"/>
+<text x="597" y="230" fill="#2454a1" font-size="25" font-weight="650">0</text>
+<rect x="630.0" y="198" width="54" height="48" rx="9" fill="#dbf4eb"/>
+<text x="657" y="230" fill="#08695f" font-size="25" font-weight="650">7</text>
+<text x="242" y="171" fill="#183451" font-size="31" font-weight="400">×</text>
+<text x="479" y="171" fill="#183451" font-size="31" font-weight="400">=</text>
+<text x="360" y="304" fill="#183451" font-size="24" font-weight="400">左列乘 −1，中列乘 0，右列乘 1。</text>
+<text x="360" y="347" fill="#08695f" font-size="25" font-weight="650">第一个输出   0 + 2 + 7 = 9</text>
+</g></svg>

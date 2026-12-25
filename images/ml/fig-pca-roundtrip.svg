@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 344" width="720" height="344" role="img" aria-labelledby="rt-title rt-desc">
+<title id="rt-title">把第三个点从二维压缩到一个坐标，再还原到原平面</title>
+<desc id="rt-desc">点 (3,3) 减均值得到 (1,1)，在右上方向的坐标是根号二。这个数乘回单位主方向，再加上均值，可以恢复点 (3,3)。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#11675e"/></marker>
+</defs>
+<rect width="720" height="344" rx="18" fill="#f8fafc"/>
+<g font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="23" fill="#163453" text-anchor="middle">
+  <text x="145" y="39" font-weight="700">原始平面</text>
+  <text x="512" y="39" font-weight="700">沿第一主方向的坐标</text>
+  <g fill="none" stroke="#dbe3eb" stroke-width="1.5">
+    <path d="M48 68v211h211M118 68v211M188 68v211M258 68v211M48 209h211M48 139h211M48 69h211"/>
+    <path d="M297 24V318" stroke="#c2cfdf"/>
+    <path d="M54 273L271 56" stroke="#2772b3" stroke-width="2.5"/>
+    <path d="M188 139L250 77" stroke="#11675e" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M360 139H667" stroke="#2772b3" stroke-width="2.5"/>
+    <path d="M512 139H640" stroke="#11675e" stroke-width="4" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#26649c"><circle cx="118" cy="209" r="7"/><circle cx="188" cy="139" r="7"/><circle cx="378" cy="139" r="7"/><circle cx="512" cy="139" r="7"/></g>
+  <g fill="#11675e"><circle cx="258" cy="69" r="8"/><circle cx="646" cy="139" r="8"/></g>
+  <text x="116" y="244">(1, 1)</text><text x="117" y="128">均值 (2, 2)</text>
+  <text x="204" y="77" fill="#11675e" font-weight="700">(3, 3)</text>
+  <text x="225" y="165" fill="#11675e">√2</text>
+  <text x="155" y="318" fill="#11675e">相对均值 (1, 1)</text>
+  <text x="378" y="105">点 1</text><text x="512" y="105">点 2</text><text x="646" y="105" fill="#11675e">点 3</text>
+  <text x="378" y="177">−√2</text><text x="512" y="177">0</text><text x="646" y="177" font-weight="700" fill="#11675e">√2</text>
+  <rect x="317" y="209" width="388" height="116" rx="12" fill="#def4ee"/>
+  <text x="511" y="243" font-weight="650" fill="#11675e">点 3 的重构</text>
+  <text x="511" y="279">√2 × (1, 1) / √2 = (1, 1)</text>
+  <text x="511" y="310">(1, 1) + (2, 2) = (3, 3)</text>
+</g>
+</svg>

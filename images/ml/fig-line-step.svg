@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="362" viewBox="0 0 720 362" role="img"><title>三条直线分别对应初始值、一次梯度更新与最小二乘解</title><rect width="720" height="362" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<path d="M65 302 L449 302" fill="none" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="38" y="310" fill="#183451" font-size="21" font-weight="400">0</text>
+<path d="M65 251 L449 251" fill="none" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="38" y="259" fill="#183451" font-size="21" font-weight="400">1</text>
+<path d="M65 200 L449 200" fill="none" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="38" y="208" fill="#183451" font-size="21" font-weight="400">2</text>
+<path d="M65 149 L449 149" fill="none" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="38" y="157" fill="#183451" font-size="21" font-weight="400">3</text>
+<path d="M65 98 L449 98" fill="none" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="38" y="106" fill="#183451" font-size="21" font-weight="400">4</text>
+<path d="M65 47 L449 47" fill="none" stroke="#c5d3df" stroke-width="1" stroke-dasharray="none"/>
+<text x="38" y="55" fill="#183451" font-size="21" font-weight="400">5</text>
+<path d="M65 28 L65 302" fill="none" stroke="#183451" stroke-width="3" stroke-dasharray="none"/>
+<text x="65" y="334" fill="#183451" font-size="24" font-weight="400">0</text>
+<text x="247" y="334" fill="#183451" font-size="24" font-weight="400">1</text>
+<text x="429" y="334" fill="#183451" font-size="24" font-weight="400">2</text>
+<path d="M65 251 L429 47" fill="none" stroke="#08695f" stroke-width="5" stroke-dasharray="none"/>
+<text x="580" y="67" fill="#08695f" font-size="24" font-weight="650">最小二乘解</text>
+<text x="580" y="100" fill="#08695f" font-size="24" font-weight="400">1 + 2x</text>
+<path d="M65 286.7 L429 242.5" fill="none" stroke="#2454a1" stroke-width="5" stroke-dasharray="none"/>
+<text x="580" y="167" fill="#2454a1" font-size="24" font-weight="650">更新一次</text>
+<text x="580" y="200" fill="#2454a1" font-size="24" font-weight="400">0.3 + 0.433x</text>
+<path d="M65 302 L429 302" fill="none" stroke="#ab4317" stroke-width="5" stroke-dasharray="none"/>
+<text x="580" y="267" fill="#ab4317" font-size="24" font-weight="650">初始预测</text>
+<text x="580" y="300" fill="#ab4317" font-size="24" font-weight="400">0</text>
+<circle cx="65" cy="251" r="8" fill="#183451"/>
+<circle cx="247" cy="149" r="8" fill="#183451"/>
+<circle cx="429" cy="47" r="8" fill="#183451"/>
+<text x="178" y="31" fill="#183451" font-size="20" font-weight="400">成绩提高值</text>
+<text x="588" y="333" fill="#183451" font-size="21" font-weight="400">横轴为练习时长</text>
+</g></svg>

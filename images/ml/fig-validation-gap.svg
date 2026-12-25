@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344" role="img"><title>训练误差和验证误差的比较</title><rect width="720" height="344" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<circle cx="65" cy="36" r="8" fill="#2454a1"/>
+<text x="136" y="44" fill="#2454a1" font-size="23" font-weight="650">训练误差</text>
+<circle cx="280" cy="36" r="8" fill="#ab4317"/>
+<text x="351" y="44" fill="#ab4317" font-size="23" font-weight="650">验证误差</text>
+<circle cx="503" cy="36" r="8" fill="#08695f"/>
+<text x="574" y="44" fill="#08695f" font-size="23" font-weight="650">验证最优</text>
+<rect x="62" y="106" width="60" height="162" rx="2" fill="#2454a1"/>
+<text x="92" y="95" fill="#2454a1" font-size="22" font-weight="650">27%</text>
+<rect x="138" y="100" width="60" height="168" rx="2" fill="#ab4317"/>
+<text x="168" y="89" fill="#ab4317" font-size="22" font-weight="650">28%</text>
+<text x="130" y="314" fill="#183451" font-size="23" font-weight="650">A  可能欠拟合</text>
+<rect x="292" y="238" width="60" height="30" rx="2" fill="#2454a1"/>
+<text x="322" y="227" fill="#2454a1" font-size="22" font-weight="650">5%</text>
+<rect x="368" y="226" width="60" height="42" rx="2" fill="#ab4317"/>
+<text x="398" y="215" fill="#ab4317" font-size="22" font-weight="650">7%</text>
+<text x="360" y="314" fill="#08695f" font-size="23" font-weight="650">B  验证最优</text>
+<rect x="522" y="266" width="60" height="2" rx="2" fill="#2454a1"/>
+<text x="552" y="255" fill="#2454a1" font-size="22" font-weight="650">0.1%</text>
+<rect x="598" y="172" width="60" height="96" rx="2" fill="#ab4317"/>
+<text x="628" y="161" fill="#ab4317" font-size="22" font-weight="650">16%</text>
+<text x="590" y="314" fill="#183451" font-size="23" font-weight="650">C  可能过拟合</text>
+<path d="M25 270 L695 270" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+</g></svg>

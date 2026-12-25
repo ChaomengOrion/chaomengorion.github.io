@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="346" viewBox="0 0 720 346" role="img"><title>同一组中心化样本在两个正交方向上的投影</title><rect width="720" height="346" rx="18" fill="#f8fafc"/><g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="181" y="40" fill="#08695f" font-size="25" font-weight="650">沿第一主方向</text>
+<path d="M51 172 L311 172" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<path d="M181 60 L181 280" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<path d="M81 272 L281 72" fill="none" stroke="#08695f" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(281 72) rotate(-45.0)" fill="#08695f" d="M0 0l-12 -6v12Z"/>
+<circle cx="106" cy="247" r="8" fill="#183451"/>
+<circle cx="181" cy="172" r="8" fill="#183451"/>
+<circle cx="256" cy="97" r="8" fill="#183451"/>
+<text x="181" y="319" fill="#08695f" font-size="23" font-weight="650">三个坐标  −√2，0，√2</text>
+<text x="539" y="40" fill="#ab4317" font-size="25" font-weight="650">沿垂直方向</text>
+<path d="M409 172 L669 172" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<path d="M539 60 L539 280" fill="none" stroke="#c5d3df" stroke-width="3" stroke-dasharray="none"/>
+<path d="M439 72 L639 272" fill="none" stroke="#ab4317" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(639 272) rotate(45.0)" fill="#ab4317" d="M0 0l-12 -6v12Z"/>
+<path d="M464 247 L614 97" fill="none" stroke="#183451" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="464" cy="247" r="8" fill="#183451"/>
+<circle cx="539" cy="172" r="8" fill="#183451"/>
+<circle cx="614" cy="97" r="8" fill="#183451"/>
+<circle cx="539" cy="172" r="13" fill="#ab4317"/>
+<circle cx="539" cy="172" r="5" fill="white"/>
+<text x="539" y="319" fill="#ab4317" font-size="23" font-weight="650">三个投影都落在原点</text>
+<path d="M360 34 L360 321" fill="none" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+</g></svg>
